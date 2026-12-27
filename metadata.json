@@ -1,0 +1,6 @@
+{
+  "name": "SSY Vegetables & Fruits Suppliers",
+  "description": "Fresh vegetables and fruits wholesale and retail ordering catalog for restaurants, hotels, caterers, and businesses across Bangalore. Build your order slip and send directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

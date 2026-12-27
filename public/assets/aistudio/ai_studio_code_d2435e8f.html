@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSY Vegetables & Fruits Suppliers | Bangalore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-900: #094a25;
+      --green-800: #0d5c2e;
+      --green-700: #13733b;
+      --green-600: #198747;
+      --green-100: #e5f4eb;
+      --green-50: #f0faf4;
+      --yellow: #ffd11a;
+      --yellow-hover: #f0c200;
+      --wa-green: #25c15f;
+      --wa-hover: #1ea851;
+      --text-dark: #16241b;
+      --text-muted: #536359;
+      --border: #dce9e1;
+      --white: #ffffff;
+      --shadow-sm: 0 4px 14px rgba(9, 74, 37, 0.06);
+      --shadow-md: 0 10px 28px rgba(9, 74, 37, 0.09);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.55;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Navbar */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #ebf2ed;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .ssy-logo-mark {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+    }
+
+    .ssy-logo-mark .leaf-row {
+      display: flex;
+      gap: 2px;
+      margin-bottom: -2px;
+    }
+
+    .ssy-logo-mark .ssy-text {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: var(--green-800);
+      letter-spacing: -0.5px;
+    }
+
+    .ssy-logo-mark .smile-arc {
+      width: 44px;
+      height: 5px;
+      border-bottom: 3px solid #2ea043;
+      border-radius: 50%;
+      margin-top: 1px;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 36px;
+      background: #d2ded7;
+    }
+
+    .brand-info h1 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--green-800);
+      line-height: 1.2;
+    }
+
+    .brand-info p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--green-800);
+    }
+
+    .cart-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green-800);
+      color: var(--white);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .cart-pill-btn:hover {
+      background: var(--green-900);
+      transform: translateY(-1px);
+    }
+
+    .cart-badge-count {
+      background: var(--yellow);
+      color: var(--text-dark);
+      min-width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 0 6px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(180deg, #effaf3 0%, #e7f6ed 100%);
+      padding: 40px 0 42px;
+      border-bottom: 1px solid #d9ece0;
+    }
+
+    .hero-top-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .pill-dark {
+      background: var(--green-800);
+      color: var(--white);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-light {
+      background: var(--white);
+      color: var(--green-800);
+      border: 1px solid #d3e5da;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: clamp(2.2rem, 4.3vw, 3.35rem);
+      font-weight: 800;
+      color: var(--green-900);
+      line-height: 1.12;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-size: 1.12rem;
+      color: var(--text-dark);
+      margin-bottom: 28px;
+      max-width: 680px;
+      font-weight: 500;
+    }
+
+    .hero-sub strong {
+      color: var(--green-700);
+      font-weight: 700;
+    }
+
+    /* 5 Circular Icons */
+    .cat-circles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 26px;
+      margin-bottom: 30px;
+    }
+
+    .cat-circle-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 92px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .cat-circle-item:hover {
+      transform: translateY(-3px);
+    }
+
+    .circle-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      color: var(--white);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .c-green-light { background: #3bb54a; }
+    .c-orange { background: #f58220; }
+    .c-green-dark { background: #0f6b36; }
+    .c-red { background: #e1262c; }
+    .c-blue { background: #1d57a6; }
+
+    .cat-circle-item span {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.25;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-solid-green {
+      background: var(--green-800);
+      color: var(--white);
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      border: 2px solid var(--green-800);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-solid-green:hover {
+      background: var(--green-900);
+      border-color: var(--green-900);
+    }
+
+    .btn-outline-green {
+      background: var(--white);
+      color: var(--green-800);
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      border: 2px solid var(--green-800);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline-green:hover {
+      background: var(--green-100);
+    }
+
+    /* Right Hero Badges */
+    .hero-badges-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 18px;
+    }
+
+    .healthy-leaf-badge {
+      background: linear-gradient(135deg, #1b8c42 0%, #0d632c 100%);
+      color: var(--white);
+      padding: 20px 26px;
+      border-radius: 6px 32px 6px 32px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      font-weight: 800;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+
+    .bangalore-sign {
+      background: #0d6b38;
+      color: var(--white);
+      padding: 6px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      width: 220px;
+    }
+
+    .bangalore-sign-inner {
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      border-radius: 8px;
+      padding: 14px 18px;
+      text-align: center;
+    }
+
+    .bangalore-sign-inner h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+
+    .bangalore-sign-inner p {
+      font-size: 0.82rem;
+      opacity: 0.95;
+      font-weight: 500;
+    }
+
+    /* Dark Green Client Strip */
+    .client-strip {
+      background: var(--green-900);
+      color: var(--white);
+      padding: 14px 0;
+    }
+
+    .client-strip-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .client-types {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .client-type-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 4px 18px;
+      border-right: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.8rem;
+      font-weight: 700;
+      gap: 3px;
+    }
+
+    .client-type-item:last-child {
+      border-right: none;
+    }
+
+    .call-wa-pill {
+      background: var(--yellow);
+      color: var(--text-dark);
+      padding: 10px 22px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .call-wa-pill:hover {
+      background: var(--yellow-hover);
+      transform: translateY(-1px);
+    }
+
+    .call-wa-pill .small-lbl {
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: block;
+      line-height: 1.1;
+    }
+
+    .call-wa-pill .phone-big {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      line-height: 1.2;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+
+    .trust-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Business Info Section */
+    .business-info {
+      padding: 46px 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--white);
+    }
+
+    .business-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .business-left h2 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--green-900);
+      margin-bottom: 14px;
+    }
+
+    .business-left .lead-green {
+      color: var(--green-800);
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+    }
+
+    .business-left p {
+      color: var(--text-dark);
+      margin-bottom: 12px;
+      font-size: 0.98rem;
+    }
+
+    .delivery-card {
+      background: var(--green-50);
+      border: 1px solid #d7ebde;
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+    }
+
+    .delivery-card h3 {
+      color: var(--green-900);
+      font-size: 1.22rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .delivery-card p {
+      color: var(--text-dark);
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .delivery-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .delivery-card a.link-green {
+      color: var(--green-800);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* Catalog Section */
+    .catalog-section {
+      padding: 52px 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--green-900);
+      margin-bottom: 4px;
+    }
+
+    .section-sub {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .catalog-toolbar {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 22px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--green-800);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      background: var(--white);
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 0.98rem;
+      font-family: inherit;
+      color: var(--text-dark);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-pill {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid #d5e6dc;
+      background: var(--green-50);
+      color: var(--green-900);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill.active,
+    .filter-pill:hover {
+      background: var(--green-900);
+      color: var(--white);
+      border-color: var(--green-900);
+    }
+
+    .showing-count {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 18px;
+    }
+
+    .product-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+      border-color: var(--green-600);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .item-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--green-50);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+    }
+
+    .cat-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--green-800);
+      background: var(--green-100);
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .cat-tag.featured-tag {
+      background: #fff4cc;
+      color: #7d5b00;
+    }
+
+    .item-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .card-controls {
+      display: grid;
+      grid-template-columns: 68px 1fr auto;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .qty-num {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #cbd9d0;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-align: center;
+      color: var(--text-dark);
+    }
+
+    .unit-select {
+      width: 100%;
+      padding: 8px 8px;
+      border: 1px solid #cbd9d0;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.88rem;
+      background: var(--white);
+      color: var(--text-dark);
+    }
+
+    .btn-add-item {
+      background: var(--green-800);
+      color: var(--white);
+      border: none;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .btn-add-item:hover {
+      background: var(--green-900);
+    }
+
+    .btn-add-item.added {
+      background: #25c15f;
+    }
+
+    /* Order Summary & Dispatch Slip */
+    .order-section {
+      padding: 52px 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .order-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .btn-clear-cart {
+      background: var(--white);
+      border: 1.5px solid var(--green-800);
+      color: var(--green-800);
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-clear-cart:hover {
+      background: var(--green-50);
+    }
+
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .slip-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .slip-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .slip-card-header h3 {
+      color: var(--green-900);
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .slip-card-header span {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .slip-table-wrap {
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    table.slip-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    table.slip-table thead {
+      background: var(--green-900);
+      color: var(--white);
+    }
+
+    table.slip-table th {
+      text-align: left;
+      padding: 11px 12px;
+      font-weight: 700;
+      font-size: 0.86rem;
+    }
+
+    table.slip-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #edf3ef;
+      vertical-align: middle;
+    }
+
+    table.slip-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .empty-row td {
+      text-align: center;
+      padding: 28px 14px;
+      color: var(--text-muted);
+    }
+
+    .table-qty-input {
+      width: 60px;
+      padding: 5px 6px;
+      border: 1px solid #cbd9d0;
+      border-radius: 6px;
+      font-weight: 700;
+      text-align: center;
+      font-family: inherit;
+    }
+
+    .remove-row-btn {
+      background: #fdecec;
+      color: #c62828;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .slip-totals-bar {
+      margin-top: 14px;
+      background: var(--green-100);
+      color: var(--green-900);
+      padding: 12px 16px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    /* Customer Details Form Card */
+    .details-card {
+      background: var(--green-50);
+      border: 1px solid #d5e8dc;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .details-card h3 {
+      color: var(--green-900);
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .field-group input,
+    .field-group textarea,
+    .field-group select {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #cddcd2;
+      border-radius: 10px;
+      background: var(--white);
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      outline: none;
+    }
+
+    .field-group input:focus,
+    .field-group textarea:focus,
+    .field-group select:focus {
+      border-color: var(--green-800);
+    }
+
+    .action-stack {
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn-wa-send {
+      background: var(--wa-green);
+      color: var(--white);
+      border: none;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.96rem;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-wa-send:hover {
+      background: var(--wa-hover);
+    }
+
+    .btn-secondary-slip {
+      background: var(--white);
+      color: var(--green-900);
+      border: 1.5px solid var(--green-800);
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-secondary-slip:hover {
+      background: var(--green-100);
+    }
+
+    /* Logos & Slogans / Shop Details Section */
+    .logos-section {
+      padding: 50px 0;
+      background: #f7fbf8;
+    }
+
+    .logos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .brand-tile {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-tile h4 {
+      color: var(--green-900);
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .brand-tile p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer {
+      background: var(--green-900);
+      color: #d6eadc;
+      padding: 22px 0;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+
+    /* Print Styles for Dispatch Slip */
+    @media print {
+      header, .hero, .client-strip, .trust-strip, .business-info, .catalog-section, .logos-section, footer, .details-card, .btn-clear-cart, .remove-row-btn {
+        display: none !important;
+      }
+      .order-grid {
+        grid-template-columns: 1fr;
+      }
+      .slip-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .business-grid,
+      .order-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-badges-col {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <div class="ssy-logo-mark">
+          <div class="leaf-row">🌿</div>
+          <span class="ssy-text">SSY</span>
+          <span class="smile-arc"></span>
+        </div>
+        <div class="brand-divider"></div>
+        <div class="brand-info">
+          <h1>SSY Vegetables &amp; Fruits Suppliers</h1>
+          <p>Freshness You Can Trust | Quality You Can Count On</p>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#catalog">Vegetables &amp; Fruits</a>
+        <a href="#order-summary">Order Summary</a>
+        <a href="#logos-slogans">Logos &amp; Slogans</a>
+      </nav>
+
+      <a href="#order-summary" class="cart-pill-btn">
+        Order Cart
+        <span class="cart-badge-count" id="headerCartCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top-pills">
+        <span class="pill-dark">🌾 Fresh Produce • Stronger Businesses</span>
+        <span class="pill-light">SSY Vegetables &amp; Fruits Suppliers</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h2>SSY Vegetables &amp; Fruits Suppliers</h2>
+          <p class="hero-sub">
+            <strong>Freshness You Can Trust</strong> | Quality You Can Count On — Direct Farm-Fresh Delivery Across Bangalore.
+          </p>
+
+          <div class="cat-circles">
+            <div class="cat-circle-item" onclick="quickFilter('Fresh Vegetables')">
+              <div class="circle-icon c-green-light">🥬</div>
+              <span>Fresh Vegetables</span>
+            </div>
+            <div class="cat-circle-item" onclick="quickFilter('Fresh Fruits')">
+              <div class="circle-icon c-orange">🍎</div>
+              <span>Fresh Fruits</span>
+            </div>
+            <div class="cat-circle-item" onclick="quickFilter('Leafy & Herbs')">
+              <div class="circle-icon c-green-dark">🌿</div>
+              <span>Leafy Vegetables</span>
+            </div>
+            <div class="cat-circle-item" onclick="quickFilter('Exotic & Seasonal')">
+              <div class="circle-icon c-red">🍒</div>
+              <span>Seasonal &amp; Exotic</span>
+            </div>
+            <div class="cat-circle-item" onclick="quickFilter('Raw & Essentials')">
+              <div class="circle-icon c-blue">📦</div>
+              <span>Bulk &amp; Wholesale Orders</span>
+            </div>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#catalog" class="btn-solid-green">Browse All Items &amp; Order</a>
+            <a href="#order-summary" class="btn-outline-green">Bulk Supply &amp; Quotations</a>
+          </div>
+        </div>
+
+        <div class="hero-badges-col">
+          <div class="healthy-leaf-badge">
+            Healthy Food<br />Better Tomorrow
+          </div>
+          <div class="bangalore-sign">
+            <div class="bangalore-sign-inner">
+              <h3>Bangalore</h3>
+              <p>Our City • Our Service</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Green Client Strip -->
+  <div class="client-strip">
+    <div class="container client-strip-wrap">
+      <div class="client-types">
+        <div class="client-type-item">🍽️ <span>Restaurants</span></div>
+        <div class="client-type-item">🏨 <span>Hotels</span></div>
+        <div class="client-type-item">🛒 <span>Supermarkets</span></div>
+        <div class="client-type-item">🍲 <span>Caterers</span></div>
+        <div class="client-type-item">🏪 <span>Shops</span></div>
+        <div class="client-type-item">🏢 <span>Businesses</span></div>
+      </div>
+
+      <a href="https://wa.me/917892426567?text=Hello%20SSY%20Vegetables%20%26%20Fruits%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" class="call-wa-pill">
+        <div>
+          <span class="small-lbl">Call / WhatsApp</span>
+          <span class="phone-big">7892426567</span>
+        </div>
+        <span style="font-size: 1.4rem;">💬</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">🌱 Quality Produce</div>
+      <div class="trust-item">🚚 Reliable Supply</div>
+      <div class="trust-item">🛡️ Hygienic &amp; Safe Handling</div>
+      <div class="trust-item">📍 Across Bangalore (Neelsandra • Shantinagar)</div>
+    </div>
+  </div>
+
+  <!-- Business Info Section -->
+  <section class="business-info">
+    <div class="container business-grid">
+      <div class="business-left">
+        <h2>Fresh Produce for Your Business</h2>
+        <p class="lead-green">
+          We are trusted suppliers of fresh vegetables and fruits to restaurants, hotels, pubs, and bars.
+        </p>
+        <p>
+          We provide high-quality produce that is carefully selected for freshness and taste.
+        </p>
+        <p>
+          Our vegetable range includes tomatoes, onions, potatoes, carrots, capsicum, and leafy greens. We also supply fresh fruits such as apples, bananas, oranges, grapes, and seasonal varieties.
+        </p>
+      </div>
+
+      <div class="delivery-card">
+        <h3>Delivery &amp; Ordering</h3>
+        <p>
+          All products are handled hygienically and delivered in excellent condition. We offer reliable service, competitive prices, and timely delivery.
+        </p>
+        <p>Bulk and regular supply orders are welcome.</p>
+        <p>
+          For quotations and orders, please
+          <a href="tel:+917892426567" class="link-green">call</a> or
+          <a href="https://wa.me/917892426567" target="_blank" class="link-green">WhatsApp</a>
+          us at <strong>7892426567</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fresh Produce Catalog -->
+  <section id="catalog" class="catalog-section">
+    <div class="container">
+      <h2 class="section-title">Fresh Produce Catalog</h2>
+      <p class="section-sub">Search and add vegetables &amp; fruits to your order list. No prices shown — wholesale &amp; retail quantities supported.</p>
+
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="searchInput" placeholder="Search vegetables, fruits, herbs (e.g., Rocket Lettuce, Yellow Lemon, Green Lemon, Tomato, Apple)..." />
+        </div>
+
+        <div class="filter-pills" id="filterPills">
+          <button class="filter-pill active" data-cat="All">All Items</button>
+          <button class="filter-pill" data-cat="Fresh Vegetables">Fresh Vegetables</button>
+          <button class="filter-pill" data-cat="Fresh Fruits">Fresh Fruits</button>
+          <button class="filter-pill" data-cat="Leafy & Herbs">Leafy &amp; Herbs</button>
+          <button class="filter-pill" data-cat="Exotic & Seasonal">Exotic &amp; Seasonal</button>
+          <button class="filter-pill" data-cat="Raw & Essentials">Raw &amp; Essentials</button>
+        </div>
+      </div>
+
+      <div class="showing-count" id="showingCount">Showing 96 items</div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Order Summary & Dispatch Slip -->
+  <section id="order-summary" class="order-section">
+    <div class="container">
+      <div class="order-header-row">
+        <div>
+          <h2 class="section-title">Order Summary &amp; Dispatch Slip</h2>
+          <p class="section-sub" style="margin-bottom: 0;">Review all added vegetables and fruits, adjust quantities, and send directly via WhatsApp or Print.</p>
+        </div>
+        <button class="btn-clear-cart" id="clearCartBtn">Clear Cart</button>
+      </div>
+
+      <div class="order-grid">
+        <!-- Left: Selected Items Table -->
+        <div class="slip-card">
+          <div class="slip-card-header">
+            <h3>Selected Items List</h3>
+            <span>SSY Vegetables &amp; Fruits Suppliers</span>
+          </div>
+
+          <div class="slip-table-wrap">
+            <table class="slip-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px;">Sl.</th>
+                  <th>Vegetable / Fruit Name</th>
+                  <th style="width: 85px;">Qty</th>
+                  <th style="width: 90px;">Unit</th>
+                  <th style="width: 85px;">Action</th>
+                </tr>
+              </thead>
+              <tbody id="cartTableBody">
+                <tr class="empty-row">
+                  <td colspan="5">Your order cart is empty. Add vegetables or fruits from the catalog above!</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="slip-totals-bar">
+            <span>Total Unique Items: <span id="totalUnique">0</span></span>
+            <span>Total Quantity Count: <span id="totalQtyCount">0</span></span>
+          </div>
+        </div>
+
+        <!-- Right: Customer / Business Details -->
+        <div class="details-card">
+          <h3>Customer / Business Details</h3>
+
+          <div class="field-group">
+            <label for="custName">Customer / Business Name *</label>
+            <input type="text" id="custName" placeholder="e.g., Hotel Taj / Ravi Kumar" />
+          </div>
+
+          <div class="field-group">
+            <label for="custPhone">Phone / WhatsApp Number</label>
+            <input type="tel" id="custPhone" placeholder="e.g., 9876543210" />
+          </div>
+
+          <div class="field-group">
+            <label for="custAddress">Delivery Area / Address (Bangalore)</label>
+            <textarea id="custAddress" rows="2" placeholder="Shop / Restaurant Address &amp; Landmark"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="waTarget">Send Order To WhatsApp Number</label>
+            <select id="waTarget">
+              <option value="917892426567">Primary: +91 7892426567 (SSY Suppliers)</option>
+              <option value="917411919591">Secondary: +91 7411919591 (S.Y.S Shop)</option>
+              <option value="918861558941">Alternate: +91 8861558941 (S.Y.S Shop)</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="custNotes">Special Instructions (Optional)</label>
+            <input type="text" id="custNotes" placeholder="e.g., Morning 6 AM delivery, fresh green quality" />
+          </div>
+
+          <div class="action-stack">
+            <button class="btn-wa-send" id="sendWaBtn">💬 Send Summarized Order on WhatsApp</button>
+            <button class="btn-secondary-slip" id="copySummaryBtn">📋 Copy Order Summary Text</button>
+            <button class="btn-secondary-slip" onclick="window.print()">🖨️ Print Order Slip</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos & Slogans / Shop Location -->
+  <section id="logos-slogans" class="logos-section">
+    <div class="container">
+      <h2 class="section-title">Logos, Slogans &amp; Store Location</h2>
+      <p class="section-sub">SSY / S.Y.S Vegetables and Fruits — Wholesale &amp; Commercial Produce Partner in Bengaluru.</p>
+
+      <div class="logos-grid">
+        <div class="brand-tile">
+          <h4>🌿 Fresh Produce • Stronger Businesses</h4>
+          <p>Consistent daily kitchen supplies engineered for restaurants, pubs, bars, hotels, and caterers.</p>
+        </div>
+        <div class="brand-tile">
+          <h4>🥗 Healthy Food • Better Tomorrow</h4>
+          <p>Hygienically sorted farm produce delivered fresh every morning across Bangalore.</p>
+        </div>
+        <div class="brand-tile">
+          <h4>📍 S.Y.S Store Address</h4>
+          <p>Shop No 11, Near Ahmed's Tandoor, Anepalya 1st Cross, Neelsandra, Shantinagar, Bengaluru - 560047</p>
+        </div>
+        <div class="brand-tile">
+          <h4>📞 Direct Quotations</h4>
+          <p>Call or WhatsApp <strong>7892426567</strong> for daily wholesale rates and bulk supply orders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="yearNow"></span> SSY (S.Y.S) Vegetables &amp; Fruits Suppliers • Bangalore • Call / WhatsApp: 7892426567
+    </div>
+  </footer>
+
+  <script>
+    const catalogItems = [
+      // Requested Additions (Featured)
+      { name: "Yellow Lemon", category: "Fresh Fruits", icon: "🍋", featured: true },
+      { name: "Green Lemon", category: "Fresh Fruits", icon: "🍋", featured: true },
+      { name: "Rocket Lettuce", category: "Leafy & Herbs", icon: "🥬", featured: true },
+
+      // Fresh Fruits (from bill)
+      { name: "Apple", category: "Fresh Fruits", icon: "🍎" },
+      { name: "Apple Indian", category: "Fresh Fruits", icon: "🍎" },
+      { name: "Apple Washington", category: "Fresh Fruits", icon: "🍎" },
+      { name: "Avocado (Butter Fruit)", category: "Fresh Fruits", icon: "🥑" },
+      { name: "Banana", category: "Fresh Fruits", icon: "🍌" },
+      { name: "Grapes Black", category: "Fresh Fruits", icon: "🍇" },
+      { name: "Grapes Green", category: "Fresh Fruits", icon: "🍇" },
+      { name: "Guava", category: "Fresh Fruits", icon: "🍐" },
+      { name: "Mango", category: "Fresh Fruits", icon: "🥭" },
+      { name: "Musk Melon", category: "Fresh Fruits", icon: "🍈" },
+      { name: "Mosambi Regular", category: "Fresh Fruits", icon: "🍊" },
+      { name: "Orange - Indian", category: "Fresh Fruits", icon: "🍊" },
+      { name: "Orange - Australia - Citrus", category: "Fresh Fruits", icon: "🍊" },
+      { name: "Papaya", category: "Fresh Fruits", icon: "🥭" },
+      { name: "Pineapple", category: "Fresh Fruits", icon: "🍍" },
+      { name: "Pomegranate (Anar)", category: "Fresh Fruits", icon: "🍎" },
+      { name: "Strawberry", category: "Fresh Fruits", icon: "🍓" },
+      { name: "Sweet Lime Mosambi", category: "Fresh Fruits", icon: "🍊" },
+      { name: "Watermelon", category: "Fresh Fruits", icon: "🍉" },
+
+      // Fresh Vegetables (from bill)
+      { name: "Baby Potato", category: "Fresh Vegetables", icon: "🥔" },
+      { name: "Baba Potato", category: "Fresh Vegetables", icon: "🥔" },
+      { name: "Potato Big", category: "Fresh Vegetables", icon: "🥔" },
+      { name: "Onion Big", category: "Fresh Vegetables", icon: "🧅" },
+      { name: "Sambar Onion", category: "Fresh Vegetables", icon: "🧅" },
+      { name: "Tomato Big-Mid", category: "Fresh Vegetables", icon: "🍅" },
+      { name: "Carrot Big", category: "Fresh Vegetables", icon: "🥕" },
+      { name: "Beetroot", category: "Fresh Vegetables", icon: "🍠" },
+      { name: "Radish", category: "Fresh Vegetables", icon: "🥬" },
+      { name: "Red Radish", category: "Fresh Vegetables", icon: "🥬" },
+      { name: "Sweet Potato", category: "Fresh Vegetables", icon: "🍠" },
+      { name: "Okolkol (Turnip)", category: "Fresh Vegetables", icon: "🥦" },
+      { name: "Cabbage", category: "Fresh Vegetables", icon: "🥬" },
+      { name: "Cauliflower (Gobi)", category: "Fresh Vegetables", icon: "🥦" },
+      { name: "Green Capsicum", category: "Fresh Vegetables", icon: "🫑" },
+      { name: "Capsicum Green/Red/Yellow", category: "Fresh Vegetables", icon: "🫑" },
+      { name: "Green Chilli", category: "Fresh Vegetables", icon: "🌶️" },
+      { name: "Cucumber", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Beans", category: "Fresh Vegetables", icon: "🫛" },
+      { name: "Haricot Beans", category: "Fresh Vegetables", icon: "🫛" },
+      { name: "Long Beans", category: "Fresh Vegetables", icon: "🫛" },
+      { name: "Green Peas", category: "Fresh Vegetables", icon: "🫛" },
+      { name: "Ladies Finger Small", category: "Fresh Vegetables", icon: "🥬" },
+      { name: "Big Brinjal Bharta", category: "Fresh Vegetables", icon: "🍆" },
+      { name: "Small Brinjal", category: "Fresh Vegetables", icon: "🍆" },
+      { name: "Bitter Gourd", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Bottle Gourd", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Ridge Gourd", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Snake Gourd", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Parwal", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Chowchow", category: "Fresh Vegetables", icon: "🍐" },
+      { name: "Coccinea (Tondekayi)", category: "Fresh Vegetables", icon: "🥒" },
+      { name: "Drumstick", category: "Fresh Vegetables", icon: "🥬" },
+      { name: "White Pumpkin", category: "Fresh Vegetables", icon: "🎃" },
+      { name: "Yellow Pumpkin", category: "Fresh Vegetables", icon: "🎃" },
+
+      // Leafy & Herbs (from bill)
+      { name: "Banana Leaves", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Basil Leaves", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Bokchoy", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Celery", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Chinese Cabbage", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Coriander", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Curry Leaves", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Dill Leaves", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Green Leaves", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Iceberg Lettuce", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Lemon Grass", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Lettuce Green/Red", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Mint Leaves", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Parsley", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Romaine Lettuce", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Rosemary", category: "Leafy & Herbs", icon: "🌿" },
+      { name: "Spinach (Palak)", category: "Leafy & Herbs", icon: "🥬" },
+      { name: "Spring Onion", category: "Leafy & Herbs", icon: "🧅" },
+      { name: "Thyme", category: "Leafy & Herbs", icon: "🌿" },
+
+      // Exotic & Seasonal (from bill)
+      { name: "Asparagus", category: "Exotic & Seasonal", icon: "🥦" },
+      { name: "Baby Corn Peeling", category: "Exotic & Seasonal", icon: "🌽" },
+      { name: "Broccoli", category: "Exotic & Seasonal", icon: "🥦" },
+      { name: "Cherry Tomato", category: "Exotic & Seasonal", icon: "🍅" },
+      { name: "European Cucumber", category: "Exotic & Seasonal", icon: "🥒" },
+      { name: "Galangal (Thai Ginger)", category: "Exotic & Seasonal", icon: "🫚" },
+      { name: "Lotus Stem (Lotus Tump)", category: "Exotic & Seasonal", icon: "🌱" },
+      { name: "Mushroom", category: "Exotic & Seasonal", icon: "🍄" },
+      { name: "Red Cabbage", category: "Exotic & Seasonal", icon: "🥬" },
+      { name: "Red/Yellow Capsicum", category: "Exotic & Seasonal", icon: "🫑" },
+      { name: "Zucchini Green/Yellow", category: "Exotic & Seasonal", icon: "🥒" },
+
+      // Raw & Essentials (from bill)
+      { name: "Coconut Big", category: "Raw & Essentials", icon: "🥥" },
+      { name: "Garlic Whole", category: "Raw & Essentials", icon: "🧄" },
+      { name: "Garlic Peeling", category: "Raw & Essentials", icon: "🧄" },
+      { name: "Ginger", category: "Raw & Essentials", icon: "🫚" },
+      { name: "Jackfruit (Raw)", category: "Raw & Essentials", icon: "🍈" },
+      { name: "Paneer", category: "Raw & Essentials", icon: "🧀" },
+      { name: "Raw Banana", category: "Raw & Essentials", icon: "🍌" },
+      { name: "Raw Mango", category: "Raw & Essentials", icon: "🥭" },
+      { name: "Raw Papaya", category: "Raw & Essentials", icon: "🍈" }
+    ];
+
+    let selectedCat = "All";
+    let searchQuery = "";
+    const cart = [];
+
+    const productsGrid = document.getElementById("productsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const filterPills = document.getElementById("filterPills");
+    const showingCount = document.getElementById("showingCount");
+    const cartTableBody = document.getElementById("cartTableBody");
+    const headerCartCount = document.getElementById("headerCartCount");
+    const totalUniqueEl = document.getElementById("totalUnique");
+    const totalQtyCountEl = document.getElementById("totalQtyCount");
+
+    function renderCatalog() {
+      const filtered = catalogItems.filter(item => {
+        const matchCat = selectedCat === "All" || item.category === selectedCat;
+        const matchText = item.name.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchCat && matchText;
+      });
+
+      showingCount.textContent = `Showing ${filtered.length} items`;
+
+      if (filtered.length === 0) {
+        productsGrid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 36px; border: 1px dashed #cbd9d0; border-radius: 16px; color: #536359;">
+            No produce found matching "<strong>${searchQuery}</strong>". Contact us on WhatsApp at <strong>7892426567</strong> for custom requests.
+          </div>
+        `;
+        return;
+      }
+
+      productsGrid.innerHTML = filtered.map((item, idx) => `
+        <div class="product-card">
+          <div>
+            <div class="card-top">
+              <div class="item-icon-box">${item.icon}</div>
+              <span class="cat-tag ${item.featured ? 'featured-tag' : ''}">${item.featured ? '★ New • ' : ''}${item.category}</span>
+            </div>
+            <div class="item-title" style="margin-top: 10px;">${item.name}</div>
+          </div>
+          <div class="card-controls">
+            <input type="number" min="0.5" step="0.5" value="1" class="qty-num" id="qty-${idx}" aria-label="Quantity" />
+            <select class="unit-select" id="unit-${idx}" aria-label="Unit">
+              <option value="KG">KG</option>
+              <option value="Box">Box</option>
+              <option value="Bunch">Bunch</option>
+              <option value="Dozen">Dozen</option>
+              <option value="Piece">Piece</option>
+              <option value="Packet">Packet</option>
+            </select>
+            <button class="btn-add-item" onclick="addItemToCart('${item.name.replace(/'/g, "\\'")}', 'qty-${idx}', 'unit-${idx}', this)">+ Add</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.quickFilter = function(cat) {
+      selectedCat = cat;
+      document.querySelectorAll(".filter-pill").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+      renderCatalog();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.addItemToCart = function(name, qtyId, unitId, btnEl) {
+      const qtyVal = parseFloat(document.getElementById(qtyId).value) || 1;
+      const unitVal = document.getElementById(unitId).value;
+
+      const existing = cart.find(c => c.name === name && c.unit === unitVal);
+      if (existing) {
+        existing.qty = +(existing.qty + qtyVal).toFixed(2);
+      } else {
+        cart.push({ name, qty: qtyVal, unit: unitVal });
+      }
+
+      btnEl.textContent = "✓ Added";
+      btnEl.classList.add("added");
+      setTimeout(() => {
+        btnEl.textContent = "+ Add";
+        btnEl.classList.remove("added");
+      }, 900);
+
+      renderCart();
+    };
+
+    window.updateCartQty = function(idx, newVal) {
+      const parsed = parseFloat(newVal);
+      if (parsed > 0) {
+        cart[idx].qty = parsed;
+        updateTotals();
+      }
+    };
+
+    window.removeCartRow = function(idx) {
+      cart.splice(idx, 1);
+      renderCart();
+    };
+
+    function updateTotals() {
+      headerCartCount.textContent = cart.length;
+      totalUniqueEl.textContent = cart.length;
+      const totalQty = cart.reduce((acc, item) => acc + Number(item.qty || 0), 0);
+      totalQtyCountEl.textContent = Number.isInteger(totalQty) ? totalQty : totalQty.toFixed(1);
+    }
+
+    function renderCart() {
+      updateTotals();
+
+      if (cart.length === 0) {
+        cartTableBody.innerHTML = `
+          <tr class="empty-row">
+            <td colspan="5">Your order cart is empty. Add vegetables or fruits from the catalog above!</td>
+          </tr>
+        `;
+        return;
+      }
+
+      cartTableBody.innerHTML = cart.map((item, idx) => `
+        <tr>
+          <td><strong>${idx + 1}</strong></td>
+          <td><strong>${item.name}</strong></td>
+          <td>
+            <input type="number" min="0.5" step="0.5" value="${item.qty}" class="table-qty-input" onchange="updateCartQty(${idx}, this.value)" />
+          </td>
+          <td>${item.unit}</td>
+          <td>
+            <button class="remove-row-btn" onclick="removeCartRow(${idx})">Remove</button>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function buildSummaryText() {
+      const name = document.getElementById("custName").value.trim() || "Not specified";
+      const phone = document.getElementById("custPhone").value.trim() || "Not provided";
+      const addr = document.getElementById("custAddress").value.trim() || "Bangalore";
+      const notes = document.getElementById("custNotes").value.trim();
+
+      let text = `*ORDER SLIP - SSY Vegetables & Fruits Suppliers*\n`;
+      text += `Customer/Business: ${name}\n`;
+      text += `Phone: ${phone}\n`;
+      text += `Address: ${addr}\n`;
+      if (notes) text += `Instructions: ${notes}\n`;
+      text += `\n*Items List (${cart.length}):*\n`;
+      cart.forEach((item, i) => {
+        text += `${i + 1}. ${item.name} — ${item.qty} ${item.unit}\n`;
+      });
+      text += `\nPlease confirm rates and dispatch timing.`;
+      return text;
+    }
+
+    filterPills.addEventListener("click", (e) => {
+      if (!e.target.classList.contains("filter-pill")) return;
+      document.querySelectorAll(".filter-pill").forEach(p => p.classList.remove("active"));
+      e.target.classList.add("active");
+      selectedCat = e.target.dataset.cat;
+      renderCatalog();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    document.getElementById("clearCartBtn").addEventListener("click", () => {
+      cart.length = 0;
+      renderCart();
+    });
+
+    document.getElementById("sendWaBtn").addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("Please add at least one vegetable or fruit to your order list first.");
+        return;
+      }
+      const targetNumber = document.getElementById("waTarget").value;
+      const summary = buildSummaryText();
+      window.open(`https://wa.me/${targetNumber}?text=${encodeURIComponent(summary)}`, "_blank");
+    });
+
+    document.getElementById("copySummaryBtn").addEventListener("click", async () => {
+      if (cart.length === 0) {
+        alert("Your order cart is empty. Add items first to copy the summary.");
+        return;
+      }
+      const summary = buildSummaryText();
+      try {
+        await navigator.clipboard.writeText(summary);
+        const btn = document.getElementById("copySummaryBtn");
+        btn.textContent = "✅ Order Summary Copied!";
+        setTimeout(() => {
+          btn.textContent = "📋 Copy Order Summary Text";
+        }, 1800);
+      } catch {
+        alert(summary);
+      }
+    });
+
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+    renderCatalog();
+  </script>
+</body>
+</html>
